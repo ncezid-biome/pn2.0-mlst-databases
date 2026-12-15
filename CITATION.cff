@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+type: software
+authors:
+  - family-names: "Katz"
+    given-names: "Lee"
+    email: gzu2@cdc.gov
+    affiliation: "CDC"
+  - family-names: "Im"
+    given-names: "Sung"
+    email: wla9@cdc.gov
+    affiliation: "CDC"
+title: "pn2.0-mlst-databases"
+url: "https://github.com/ncezid-biome/pn2.0-mlst-databases"
